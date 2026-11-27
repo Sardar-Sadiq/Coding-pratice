@@ -27,6 +27,7 @@
 # a= str(input())
 # print(is_pali(a))
 
+# reverse
 # def reverse(n):
 #     num = int(n)
 #     return n == n[::-1]
